@@ -5,6 +5,9 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "11:15"
+      timezone: Europe/Berlin
     open-pull-requests-limit: 3
     groups:
       actions-patch:
